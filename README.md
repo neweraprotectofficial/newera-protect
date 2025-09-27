@@ -1,4 +1,4 @@
-# newera-protect
+# NewEra Protect Reviews (Reports): New Reports Show 95% of Users Reduce Bladder Urgency in Weeks. See How.
 ## By optimizing kidney function, you automatically strengthen your pelvic floor, maintain natural beauty, and  ALLEVIATE BLADDER LEAKAGE!*
 NewEra Protect is a pelvic health supplement that uses natural ingredients to improve bladder function urinary tract health, and overall pelvic wellness.It is designed to enhance overall pelvic health by using a unique blend of natural plant-based compounds that are known for their soothing and strengthening properties.
 
